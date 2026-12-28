@@ -1,6 +1,6 @@
 cask "inlet" do
-  version "0.1.5"
-  sha256 "920397438f1e0dae6ca90576411592f340c3245cfcada78b3ec9f75e719ed49f"
+  version "0.1.8"
+  sha256 "c38023dc0f469ce098a0262d2743b029404abcb7326a320ce3b1bdb761347929"
 
   url "https://github.com/colbytimm/inlet-releases/releases/download/v#{version}/Inlet-#{version}.zip"
   name "Inlet"
